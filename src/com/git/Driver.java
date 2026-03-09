@@ -5,7 +5,9 @@ import java.math.BigInteger;
 public class Driver {
 
 	public static void main(String[] args) {
-		System.out.println("Factorial of 8975: " + factorial(8975));
+		for (int i=0; i<Integer.MAX_VALUE; i++) {
+			System.out.println("Factorial of "+i+": "+factorial(i));
+		}
 	}
 	
 	public static BigInteger factorial(int num) {
